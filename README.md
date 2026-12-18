@@ -69,6 +69,7 @@
 | ------- |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3099-harshad-number](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3099-harshad-number) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
