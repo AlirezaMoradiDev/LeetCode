@@ -71,6 +71,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/0319-bulb-switcher) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3099-harshad-number](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3099-harshad-number) |
@@ -173,4 +174,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
