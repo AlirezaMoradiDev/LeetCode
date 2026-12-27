@@ -70,6 +70,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3838-weighted-word-mapping](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -83,6 +84,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
+| [3894-traffic-signal-color](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -99,6 +101,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3838-weighted-word-mapping](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AlirezaMoradiDev/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
